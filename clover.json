@@ -1,0 +1,18 @@
+{
+  "name": "CloverRelaunchGuard",
+  "type": "js",
+  "version": "1.1.0",
+  "author": "djkcyl",
+  "description": "拦截 QQNT 内部重启（app.relaunch / child_process / shell.openPath），重定向至 CloverLoader.exe，防止自动重启后丢失注入",
+  "logo": "logo.png",
+  "platform": "any",
+  "environments": [
+    "desktop"
+  ],
+  "extraInfo": {
+    "repository": "https://github.com/djkcyl/CloverRelaunchGuard"
+  },
+  "format": "esm",
+  "entry": "main.js",
+  "rendererEntry": "renderer.js"
+}
